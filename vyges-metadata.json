@@ -15,7 +15,7 @@
     "digital"
   ],
   "created": "2025-11-01T00:00:00Z",
-  "updated": "2026-08-01T18:32:57Z",
+  "updated": "2026-12-06T20:42:03Z",
   "source": {
     "type": "git",
     "url": "https://github.com/vyges/fast-fourier-transform-ip",
@@ -814,9 +814,7 @@
         }
       ],
       "sram": {
-        "macro": "sky130_sram_2kbyte_1rw1r_32x512_8",
         "depth_from": "2 * (1 << config.FFT_MAX_LENGTH_LOG2)",
-        "bank_depth": 512,
         "data_width": 32,
         "wrapper_module": "fft_data_sram"
       },
@@ -824,7 +822,6 @@
         "bank_count": 2,
         "bank_depth": 1024,
         "data_width": 32,
-        "macro_hint": "CF_SRAM_1024x32",
         "define": "FFT_USE_SRAM_MACRO",
         "pin_cluster_edge": "N",
         "bus_ports": [
